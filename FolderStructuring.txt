@@ -1,0 +1,39 @@
+mkdir -p novanews
+cd novanews
+
+mkdir -p backend/{routers,crews,agents,tasks,tools,db,auth}
+
+touch backend/main.py
+
+touch backend/routers/{news.py,library.py,ai.py}
+
+touch backend/crews/{headline_crew.py,search_crew.py,summary_crew.py,library_crew.py}
+
+touch backend/agents/{news_agent.py,summary_agent.py,library_agent.py,search_agent.py}
+
+touch backend/tasks/{news_tasks.py,summary_tasks.py,library_tasks.py,search_tasks.py}
+
+touch backend/tools/{newsapi_tool.py,gemini_tool.py,database_tool.py}
+
+touch backend/db/{connection.py,models.py}
+
+touch backend/auth/clerk.py
+
+touch backend/{Dockerfile,requirements.txt}
+
+
+mkdir -p frontend/app/search
+mkdir -p frontend/app/library
+mkdir -p frontend/components
+mkdir -p frontend/lib
+
+touch frontend/app/page.tsx
+touch frontend/app/search/page.tsx
+touch frontend/app/library/page.tsx
+touch frontend/app/layout.tsx
+
+touch frontend/components/{NewsCard.tsx,SummaryModal.tsx,Navbar.tsx}
+
+touch frontend/lib/api.ts
+
+echo "Novanews project structure created successfully!"

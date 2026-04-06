@@ -1,0 +1,6 @@
+gcloud builds submit --tag gcr.io/novanews-492111/novanews-backend
+
+gcloud run deploy novanews-api \
+  --source . \
+  --region us-central1 \
+  --allow-unauthenticated
